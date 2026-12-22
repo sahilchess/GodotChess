@@ -1,29 +1,35 @@
+<div align="center">
+
 # GodotChess
 
-![s](https://hackatime.hackclub.com/api/v1/badge/U05D9BJD4UC/project/chess%20king%E2%99%9F%EF%B8%8F%F0%9F%91%91,CursedChess,GodotChess,sahilchess)
-<br>
-chess built in godot 4.
+chess built in godot 4. play the computer, a friend online, or someone next to you.
 
-## features
+<a href="https://sahilchess.itch.io/godot-chess"><img width="280" alt="play it on itch.io" src="https://img.shields.io/badge/play_it_on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"></a>
 
-- play the computer: easy, medium or hard, as either color
-- play online: quick match with a stranger or a 4 letter room code for a friend, with rematches and reconnecting
-- two players on the same screen
-- full legal move generation for every piece
-- castling (kingside and queenside)
-- en passant
-- pawn promotion
-- check and checkmate detection
-- stalemate detection
-- draw detection: fifty move rule, threefold repetition, insufficient material
+runs in your browser, nothing to install
+
+<a href="https://sahilchess.itch.io/godot-chess"><img width="45%" alt="the main menu" src="docs/menu.png"></a> <a href="https://sahilchess.itch.io/godot-chess"><img width="45%" alt="a game with the bishop's legal moves shown as dots" src="docs/game.png"></a>
+
+<img alt="time spent on this project" src="https://hackatime.hackclub.com/api/v1/badge/U05D9BJD4UC/project/chess%20king%E2%99%9F%EF%B8%8F%F0%9F%91%91,CursedChess,GodotChess,sahilchess">
+
+</div>
 
 ## how to play
 
-[here](https://sahilchess.itch.io/godot-chess)
-<img width="2500" height="auto" alt="image" src="https://github.com/user-attachments/assets/0ae066fd-1777-4db7-93ad-01a6f8b96942" />
+click a piece to see its legal moves as dots, then click a dot to move. for a game with a friend, pick **play online**, then **create a room**, and send them the 4 letter code.
 
+## features
 
-open the link above. click a piece to see its legal moves as dots, click a dot to move. pick the computer, online or two players from the menu.
+**ways to play**
+- the computer: easy, medium or hard, as either color
+- online: quick match with a stranger or a room code for a friend, with rematches and reconnecting
+- two players on the same screen
+
+**all the rules**
+- full legal move generation for every piece
+- castling (kingside and queenside), en passant and pawn promotion
+- check, checkmate and stalemate detection
+- draw detection: fifty move rule, threefold repetition, insufficient material
 
 ## tech
 
@@ -42,6 +48,7 @@ open the link above. click a piece to see its legal moves as dots, click a dot t
 - `server/` online play server
 - `tests/` checks for the rules and the computer
 - `assets/` piece sprites and textures
+- `docs/` screenshots for this readme
 - `production/` final export stuff
 - `addons/` godot wakatime
 
