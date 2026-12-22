@@ -29,7 +29,7 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [online]
 
-server_url="wss://YOUR-SERVER.onrender.com"
+server_url="wss://godot-chess-server.onrender.com"
 server_url.debug="ws://localhost:8080"
 
 [physics]
