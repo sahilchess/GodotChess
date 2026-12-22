@@ -1,0 +1,10 @@
+# lets render.com host the online play server: new > blueprint > pick this repo
+services:
+  - type: web
+    name: godot-chess-server
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /

@@ -10,6 +10,10 @@
 [ext_resource type="Texture2D" uid="uid://bmmt31nb526bf" path="res://assets/black_bishop.png" id="6_choun"]
 [ext_resource type="Texture2D" uid="uid://bs6nmydq4udho" path="res://assets/black_queen.png" id="8_ya4ey"]
 [ext_resource type="FontFile" uid="uid://x5gw1kn7xf1l" path="res://assets/Planes_ValMore.ttf" id="10_choun"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="11_main"]
+[ext_resource type="Script" path="res://scripts/online.gd" id="12_online"]
+[ext_resource type="PackedScene" path="res://scenes/menu.tscn" id="13_menu"]
+[ext_resource type="Theme" path="res://assets/ui_theme.tres" id="14_theme"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3i36n"]
 texture = ExtResource("1_tefeu")
@@ -87,12 +91,57 @@ texture = ExtResource("8_ya4ey")
 bg_color = Color(0.75017357, 0, 0.118855275, 1)
 
 [node name="Main" type="Node2D" unique_id=1052450124]
+script = ExtResource("11_main")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2103333792]
 offset = Vector2(72, -72)
 zoom = Vector2(4, 4)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1516396345]
+
+[node name="Hud" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("14_theme")
+
+[node name="Status" type="Label" parent="CanvasLayer/Hud"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 30.0
+offset_bottom = 90.0
+grow_horizontal = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Buttons" type="HBoxContainer" parent="CanvasLayer/Hud"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -98.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="MenuButton" type="Button" parent="CanvasLayer/Hud/Buttons"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "MENU"
+
+[node name="AgainButton" type="Button" parent="CanvasLayer/Hud/Buttons"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "RESIGN"
 
 [node name="white_pieces" type="Control" parent="CanvasLayer" unique_id=1124237794]
 visible = false
@@ -275,3 +324,8 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_8qaqk")
 text = "DRAW: INSUFFICIENT MATERIAL"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Online" type="Node" parent="."]
+script = ExtResource("12_online")
+
+[node name="Menu" parent="." instance=ExtResource("13_menu")]

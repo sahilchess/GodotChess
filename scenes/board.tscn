@@ -8,6 +8,8 @@ texture_filter = 1
 texture = ExtResource("1_tx6nw")
 script = ExtResource("2_nglv8")
 
+[node name="Highlights" type="Node2D" parent="."]
+
 [node name="Pieces" type="Node2D" parent="." unique_id=725315362]
 
 [node name="Dots" type="Node2D" parent="." unique_id=1733609267]
