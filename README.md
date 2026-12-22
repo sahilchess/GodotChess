@@ -1,5 +1,7 @@
 # GodotChess
 
+![s](https://hackatime.hackclub.com/api/v1/badge/U05D9BJD4UC/project/chess%20king%E2%99%9F%EF%B8%8F%F0%9F%91%91,CursedChess,GodotChess,sahilchess)
+<br>
 chess built in godot 4.
 
 ## features
