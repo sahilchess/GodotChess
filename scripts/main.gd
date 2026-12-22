@@ -252,4 +252,4 @@ func _status_text() -> String:
 	if mode == Mode.TWO_PLAYERS:
 		return check + ("WHITE TO MOVE" if board.rules.white else "BLACK TO MOVE")
 	if board.is_players_turn(): return check + "YOUR TURN"
-	return check + ("COMPUTER IS THINKING..." if mode == Mode.COMPUTER else "OPPONENT'S TURN")
+	return check + ("COMPUTER IS THINKING..." if mode == Mode.COMPUTER else "OPPONENT TO MOVE")

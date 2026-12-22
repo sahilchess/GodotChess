@@ -108,7 +108,7 @@ func _process(delta: float) -> void:
 	if !_greeted:
 		_give_up_in -= delta
 		if _give_up_in <= 0.0:
-			_fail("COULDN'T REACH THE SERVER")
+			_fail("CAN NOT REACH THE SERVER")
 			return
 
 	if _socket == null:
