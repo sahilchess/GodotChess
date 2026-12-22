@@ -192,7 +192,7 @@ func setup_plugin() -> void:
 	resource_saved.connect(_resource_saved)
 	 
 	# Grab API key if needed
-	var api_key = "d699c000-05d6-4900-b1fd-585cb42889b5"
+	var api_key = get_api_key()
 	if api_key == null:
 		request_api_key()
 	await get_tree().process_frame
@@ -221,7 +221,7 @@ func send_heartbeat(filepath: String, catagory: String, line_num: int, cursor_po
 		return
 
 	# Check Wakatime API key
-	var api_key = "d699c000-05d6-4900-b1fd-585cb42889b5"
+	var api_key = get_api_key()
 	if api_key == null:
 		Utils.plugin_print("Failed to get Wakatime API key. Are you sure it's correct?")
 		if (key_get_tries < 3):
